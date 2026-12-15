@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "description": "Approved synthetic MRT teaching images. Paths are relative to the repository root.",
-  "count": 102,
+  "count": 139,
   "protocols": [
     {
       "protocol": "Akustikus_AKN",
       "protocolName": "Akustikus (AKN)",
-      "count": 2
+      "count": 4
     },
     {
       "protocol": "Arteriitis",
@@ -31,12 +31,12 @@
     {
       "protocol": "Endometriose",
       "protocolName": "Endometriose",
-      "count": 5
+      "count": 7
     },
     {
       "protocol": "Enterographie",
       "protocolName": "Enterographie",
-      "count": 10
+      "count": 13
     },
     {
       "protocol": "Epilepsie",
@@ -96,12 +96,12 @@
     {
       "protocol": "LWS",
       "protocolName": "LWS",
-      "count": 2
+      "count": 6
     },
     {
       "protocol": "Leber",
       "protocolName": "Leber",
-      "count": 6
+      "count": 10
     },
     {
       "protocol": "Multiple_Sklerose",
@@ -111,12 +111,12 @@
     {
       "protocol": "Nebenniere",
       "protocolName": "Nebenniere",
-      "count": 5
+      "count": 8
     },
     {
       "protocol": "Niere",
       "protocolName": "Niere",
-      "count": 8
+      "count": 10
     },
     {
       "protocol": "OSG",
@@ -141,12 +141,12 @@
     {
       "protocol": "Prostata",
       "protocolName": "Prostata",
-      "count": 3
+      "count": 8
     },
     {
       "protocol": "Rektum",
       "protocolName": "Rektum",
-      "count": 4
+      "count": 7
     },
     {
       "protocol": "Sakrum",
@@ -161,12 +161,12 @@
     {
       "protocol": "Sella_Hypophyse",
       "protocolName": "Sella/Hypophyse",
-      "count": 5
+      "count": 9
     },
     {
       "protocol": "Sternum",
       "protocolName": "Sternum",
-      "count": 1
+      "count": 3
     },
     {
       "protocol": "Stroke",
@@ -176,7 +176,7 @@
     {
       "protocol": "Unterschenkel",
       "protocolName": "Unterschenkel",
-      "count": 5
+      "count": 8
     },
     {
       "protocol": "Vorfuss",
@@ -1306,6 +1306,487 @@
       "bytes": 606893,
       "width": 1254,
       "height": 1254
+    },
+    {
+      "id": "Akustikus_AKN/img_DWI_ADC/dwi",
+      "protocol": "Akustikus_AKN",
+      "protocolName": "Akustikus (AKN)",
+      "sequence": "DWI + ADC",
+      "view": "DWI",
+      "source": "Akustikus_AKN/img_DWI_ADC",
+      "path": "images/Akustikus_AKN/img_DWI_ADC/dwi.png",
+      "sha256": "98ae1060c63a0908172f7c0f95efb9502c76ecd4198bd304a5d6e647ffbe4805",
+      "bytes": 552890,
+      "width": 887,
+      "height": 887
+    },
+    {
+      "id": "Akustikus_AKN/img_DWI_ADC/adc",
+      "protocol": "Akustikus_AKN",
+      "protocolName": "Akustikus (AKN)",
+      "sequence": "DWI + ADC",
+      "view": "ADC",
+      "source": "Akustikus_AKN/img_DWI_ADC",
+      "path": "images/Akustikus_AKN/img_DWI_ADC/adc.png",
+      "sha256": "1b228dd342b7c60a432d150a29b9dc584777c68cbf490fddbd4a89318f9087a7",
+      "bytes": 669784,
+      "width": 887,
+      "height": 887
+    },
+    {
+      "id": "Endometriose/img_T1_3D_Dixon/bright-fat",
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "sequence": "T1 3D Dixon (opc.)",
+      "view": "bright fat",
+      "source": "Endometriose/img_T1_3D_Dixon",
+      "path": "images/Endometriose/img_T1_3D_Dixon/bright-fat.png",
+      "sha256": "f59ae60d98140191ac638574e438000c436b1af02ca1a6a9bf28d4132dc39279",
+      "bytes": 73170,
+      "width": 184,
+      "height": 216
+    },
+    {
+      "id": "Endometriose/img_T1_3D_Dixon/suppressed-fat",
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "sequence": "T1 3D Dixon (opc.)",
+      "view": "suppressed fat",
+      "source": "Endometriose/img_T1_3D_Dixon",
+      "path": "images/Endometriose/img_T1_3D_Dixon/suppressed-fat.png",
+      "sha256": "66d40193813aa9546618d3dbca23ed97e1799dbac0faa8771231273055320b9f",
+      "bytes": 58729,
+      "width": 178,
+      "height": 216
+    },
+    {
+      "id": "Enterographie/img_Localizer/kor",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "Localizer",
+      "view": "kor",
+      "source": "Enterographie/img_Localizer",
+      "path": "images/Enterographie/img_Localizer/kor.png",
+      "sha256": "a3b4f1c23ee0d8b59e1221975b4afff206ae889972392650cc6fb94f6e901f44",
+      "bytes": 40069,
+      "width": 163,
+      "height": 204
+    },
+    {
+      "id": "Enterographie/img_Localizer/sag",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "Localizer",
+      "view": "sag",
+      "source": "Enterographie/img_Localizer",
+      "path": "images/Enterographie/img_Localizer/sag.png",
+      "sha256": "63ec2aeac7060fa5f4e5a1c5e5e4eace3aa666a0a5e13327a7484df2d51eb160",
+      "bytes": 36470,
+      "width": 150,
+      "height": 204
+    },
+    {
+      "id": "Enterographie/img_Localizer/ax",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "Localizer",
+      "view": "ax",
+      "source": "Enterographie/img_Localizer",
+      "path": "images/Enterographie/img_Localizer/ax.png",
+      "sha256": "fe571e82b49045336a0fae965c946798405e9ae26edf870d835c7df3cfa34f3b",
+      "bytes": 37213,
+      "width": 315,
+      "height": 106
+    },
+    {
+      "id": "LWS/img_T1_TSE_FS_KM_sag_ax/sag",
+      "protocol": "LWS",
+      "protocolName": "LWS",
+      "sequence": "T1 TSE FS + KM sag/ax",
+      "view": "sag",
+      "source": "LWS/img_T1_TSE_FS_KM_sag_ax",
+      "path": "images/LWS/img_T1_TSE_FS_KM_sag_ax/sag.png",
+      "sha256": "fddae5dad75a3be2b885d99e71c52c7cb4c24ff7267e08cb88ac0b9959220b19",
+      "bytes": 124994,
+      "width": 190,
+      "height": 362
+    },
+    {
+      "id": "LWS/img_T1_TSE_FS_KM_sag_ax/ax",
+      "protocol": "LWS",
+      "protocolName": "LWS",
+      "sequence": "T1 TSE FS + KM sag/ax",
+      "view": "ax",
+      "source": "LWS/img_T1_TSE_FS_KM_sag_ax",
+      "path": "images/LWS/img_T1_TSE_FS_KM_sag_ax/ax.png",
+      "sha256": "44ef61bf70cf1f34f1b429d30113daf7556fc36b0521c3a60f40df9b3e7504f6",
+      "bytes": 66402,
+      "width": 172,
+      "height": 362
+    },
+    {
+      "id": "LWS/img_T1_TSE_sag_ax/sag",
+      "protocol": "LWS",
+      "protocolName": "LWS",
+      "sequence": "T1 TSE sag/ax",
+      "view": "sag",
+      "source": "LWS/img_T1_TSE_sag_ax",
+      "path": "images/LWS/img_T1_TSE_sag_ax/sag.png",
+      "sha256": "044aaa38d1d6ec783673ee0e1552d65c1edf41f266cb8174fc7f891fbf20e251",
+      "bytes": 121747,
+      "width": 191,
+      "height": 362
+    },
+    {
+      "id": "LWS/img_T1_TSE_sag_ax/ax",
+      "protocol": "LWS",
+      "protocolName": "LWS",
+      "sequence": "T1 TSE sag/ax",
+      "view": "ax",
+      "source": "LWS/img_T1_TSE_sag_ax",
+      "path": "images/LWS/img_T1_TSE_sag_ax/ax.png",
+      "sha256": "171c63442f8b8651989c2e1a27c703a5c951c8b1da8a7a5e61acdf4163246be0",
+      "bytes": 68899,
+      "width": 171,
+      "height": 362
+    },
+    {
+      "id": "Leber/img_MR-Elastographie/magnitude",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "MR-Elastographie",
+      "view": "magnitude",
+      "source": "Leber/img_MR-Elastographie",
+      "path": "images/Leber/img_MR-Elastographie/magnitude.png",
+      "sha256": "017399b038aa7e7aa5a2ea0dfbdec707d59ecfe83659a7f03aa5bb866656683a",
+      "bytes": 585028,
+      "width": 857,
+      "height": 887
+    },
+    {
+      "id": "Leber/img_MR-Elastographie/stiffness",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "MR-Elastographie",
+      "view": "stiffness",
+      "source": "Leber/img_MR-Elastographie",
+      "path": "images/Leber/img_MR-Elastographie/stiffness.png",
+      "sha256": "679050c1fcfc81c1ab24a6350c1f3ac606443087803c8228ab170c9a351ccba7",
+      "bytes": 716046,
+      "width": 917,
+      "height": 887
+    },
+    {
+      "id": "Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor/ax",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "T1 3D GRE FS fase hepatobiliar ax/kor",
+      "view": "ax",
+      "source": "Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor",
+      "path": "images/Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor/ax.png",
+      "sha256": "e7e17b360947d35dba04d0a5f9c3a18719895a5b6ec32f64396537e2ab95d0ab",
+      "bytes": 153427,
+      "width": 625,
+      "height": 623
+    },
+    {
+      "id": "Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor/kor",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "T1 3D GRE FS fase hepatobiliar ax/kor",
+      "view": "kor",
+      "source": "Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor",
+      "path": "images/Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor/kor.png",
+      "sha256": "e651004583d0a3f2c29f8ac848d4d7092a3eca8489d3c590a3364b01f7ec3b56",
+      "bytes": 194140,
+      "width": 625,
+      "height": 623
+    },
+    {
+      "id": "Nebenniere/img_Localizer/kor",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "Localizer",
+      "view": "kor",
+      "source": "Nebenniere/img_Localizer",
+      "path": "images/Nebenniere/img_Localizer/kor.png",
+      "sha256": "b429ce6995477d5bb9886cc82588f15a9707e5978fbc05dd6df2e0b8ebf26326",
+      "bytes": 49220,
+      "width": 222,
+      "height": 156
+    },
+    {
+      "id": "Nebenniere/img_Localizer/ax",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "Localizer",
+      "view": "ax",
+      "source": "Nebenniere/img_Localizer",
+      "path": "images/Nebenniere/img_Localizer/ax.png",
+      "sha256": "b184a723383ae91ae5cc68ced14e10affb8b4791398c1d822ac4958c28404c6b",
+      "bytes": 30456,
+      "width": 222,
+      "height": 114
+    },
+    {
+      "id": "Nebenniere/img_Localizer/sag",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "Localizer",
+      "view": "sag",
+      "source": "Nebenniere/img_Localizer",
+      "path": "images/Nebenniere/img_Localizer/sag.png",
+      "sha256": "cee4aa2c42cf4fd36331f2efbce16e0e5e1d3cc8d80625f063c3771edbb5be7b",
+      "bytes": 53892,
+      "width": 138,
+      "height": 272
+    },
+    {
+      "id": "Niere/img_HASTE_SSFSE_ax_kor/ax",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "HASTE/SSFSE ax/kor",
+      "view": "ax",
+      "source": "Niere/img_HASTE_SSFSE_ax_kor",
+      "path": "images/Niere/img_HASTE_SSFSE_ax_kor/ax.png",
+      "sha256": "7f88c4527ba04440bb2fa05dd37b665cb97435f2bc684f9bd1543d510ddb79c7",
+      "bytes": 39519,
+      "width": 341,
+      "height": 339
+    },
+    {
+      "id": "Niere/img_HASTE_SSFSE_ax_kor/kor",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "HASTE/SSFSE ax/kor",
+      "view": "kor",
+      "source": "Niere/img_HASTE_SSFSE_ax_kor",
+      "path": "images/Niere/img_HASTE_SSFSE_ax_kor/kor.png",
+      "sha256": "3fe6ea9fe8fa5ee27848db8371ea1a8336a84dd18a99bcb2158a540fb4eab1bc",
+      "bytes": 38941,
+      "width": 341,
+      "height": 339
+    },
+    {
+      "id": "Prostata/img_DWI_ADC/dwi",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "DWI + ADC",
+      "view": "DWI",
+      "source": "Prostata/img_DWI_ADC",
+      "path": "images/Prostata/img_DWI_ADC/dwi.png",
+      "sha256": "1315dfaffe07ce31094500bb642a44d000a19f1fea212810a398389cfe9b24dd",
+      "bytes": 81629,
+      "width": 222,
+      "height": 444
+    },
+    {
+      "id": "Prostata/img_DWI_ADC/adc",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "DWI + ADC",
+      "view": "ADC",
+      "source": "Prostata/img_DWI_ADC",
+      "path": "images/Prostata/img_DWI_ADC/adc.png",
+      "sha256": "f047fb86debf5e0611c080818c2a29f19545a1f8d3b0a25a4035c473e27a65f2",
+      "bytes": 127554,
+      "width": 222,
+      "height": 444
+    },
+    {
+      "id": "Prostata/img_Localizer/sag",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "Localizer",
+      "view": "sag",
+      "source": "Prostata/img_Localizer",
+      "path": "images/Prostata/img_Localizer/sag.png",
+      "sha256": "ecad4dfe9beb91e2b8f4d7def6e655dfad15ba26fad8d731cb4805f04d66e2be",
+      "bytes": 162075,
+      "width": 241,
+      "height": 444
+    },
+    {
+      "id": "Prostata/img_Localizer/ax",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "Localizer",
+      "view": "ax",
+      "source": "Prostata/img_Localizer",
+      "path": "images/Prostata/img_Localizer/ax.png",
+      "sha256": "d00def541ec62b92b4f3ddbd3391cadd7af9921fe771b2899f033cd2e6a23b5f",
+      "bytes": 63028,
+      "width": 201,
+      "height": 217
+    },
+    {
+      "id": "Prostata/img_Localizer/kor",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "Localizer",
+      "view": "kor",
+      "source": "Prostata/img_Localizer",
+      "path": "images/Prostata/img_Localizer/kor.png",
+      "sha256": "6628c66289305c27693bdac03ca4a4ae2c43171f18e786b454d4c1c27a76693f",
+      "bytes": 70668,
+      "width": 201,
+      "height": 224
+    },
+    {
+      "id": "Rektum/img_Localizer/ax",
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "sequence": "Localizer",
+      "view": "ax",
+      "source": "Rektum/img_Localizer",
+      "path": "images/Rektum/img_Localizer/ax.png",
+      "sha256": "d589f2251e0487ce9dad2d92a716cb3ca92a1f205f7674e157a64affbcc85014",
+      "bytes": 155148,
+      "width": 620,
+      "height": 617
+    },
+    {
+      "id": "Rektum/img_Localizer/sag",
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "sequence": "Localizer",
+      "view": "sag",
+      "source": "Rektum/img_Localizer",
+      "path": "images/Rektum/img_Localizer/sag.png",
+      "sha256": "ad9f5df560959f35f3ed692ea642a842c640d2f50b28e01b388f8fc15e012a3a",
+      "bytes": 149812,
+      "width": 619,
+      "height": 617
+    },
+    {
+      "id": "Rektum/img_Localizer/kor",
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "sequence": "Localizer",
+      "view": "kor",
+      "source": "Rektum/img_Localizer",
+      "path": "images/Rektum/img_Localizer/kor.png",
+      "sha256": "365848b908f9bc216c5d285e160b49c3605949a3a56fcaa58731ab50d51d5ae3",
+      "bytes": 172239,
+      "width": 620,
+      "height": 617
+    },
+    {
+      "id": "Sella_Hypophyse/img_T1_dinamica_KM_kor/nativ",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T1 dinámica + KM kor",
+      "view": "nativ",
+      "source": "Sella_Hypophyse/img_T1_dinamica_KM_kor",
+      "path": "images/Sella_Hypophyse/img_T1_dinamica_KM_kor/nativ.png",
+      "sha256": "4eeba00a860f40581e7512f3711a35c10c2be38d58cc3fe7bb9b92fb463b5576",
+      "bytes": 181134,
+      "width": 627,
+      "height": 627
+    },
+    {
+      "id": "Sella_Hypophyse/img_T1_dinamica_KM_kor/30-s",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T1 dinámica + KM kor",
+      "view": "30 s",
+      "source": "Sella_Hypophyse/img_T1_dinamica_KM_kor",
+      "path": "images/Sella_Hypophyse/img_T1_dinamica_KM_kor/30-s.png",
+      "sha256": "f136225117f8ca80bb474acccfd61a9272940514ded575cfb0f6cda7f9d834b3",
+      "bytes": 182908,
+      "width": 627,
+      "height": 627
+    },
+    {
+      "id": "Sella_Hypophyse/img_T1_dinamica_KM_kor/60-s",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T1 dinámica + KM kor",
+      "view": "60 s",
+      "source": "Sella_Hypophyse/img_T1_dinamica_KM_kor",
+      "path": "images/Sella_Hypophyse/img_T1_dinamica_KM_kor/60-s.png",
+      "sha256": "eefa690dea82302de7695b0a3e2668b786ddd38150d68fdfe07cda816df23279",
+      "bytes": 184152,
+      "width": 627,
+      "height": 627
+    },
+    {
+      "id": "Sella_Hypophyse/img_T1_dinamica_KM_kor/120-s",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T1 dinámica + KM kor",
+      "view": "120 s",
+      "source": "Sella_Hypophyse/img_T1_dinamica_KM_kor",
+      "path": "images/Sella_Hypophyse/img_T1_dinamica_KM_kor/120-s.png",
+      "sha256": "cc09b272502de8f1f5e0444e4a4b09da5fd3610b375aa87252c538ecc2874b57",
+      "bytes": 183274,
+      "width": 627,
+      "height": 627
+    },
+    {
+      "id": "Sternum/img_T2_TSE_sag_ax/sag",
+      "protocol": "Sternum",
+      "protocolName": "Sternum",
+      "sequence": "T2 TSE sag/ax",
+      "view": "sag",
+      "source": "Sternum/img_T2_TSE_sag_ax",
+      "path": "images/Sternum/img_T2_TSE_sag_ax/sag.png",
+      "sha256": "dddb370770dddf536db8f42e76a01140ff488b62d94078c4a8472e745e0e554f",
+      "bytes": 125308,
+      "width": 205,
+      "height": 444
+    },
+    {
+      "id": "Sternum/img_T2_TSE_sag_ax/ax",
+      "protocol": "Sternum",
+      "protocolName": "Sternum",
+      "sequence": "T2 TSE sag/ax",
+      "view": "ax",
+      "source": "Sternum/img_T2_TSE_sag_ax",
+      "path": "images/Sternum/img_T2_TSE_sag_ax/ax.png",
+      "sha256": "e8b3da642276d90a464bf487912813f11ebf82f4356b6b3d3d66299e35d25b33",
+      "bytes": 94076,
+      "width": 238,
+      "height": 444
+    },
+    {
+      "id": "Unterschenkel/img_Localizer/kor",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "Localizer",
+      "view": "kor",
+      "source": "Unterschenkel/img_Localizer",
+      "path": "images/Unterschenkel/img_Localizer/kor.png",
+      "sha256": "f8387d6e367960b45e54deb1e9e8852cc35a5c94b8a9ba25d5b972de6aa62c5f",
+      "bytes": 502456,
+      "width": 494,
+      "height": 1127
+    },
+    {
+      "id": "Unterschenkel/img_Localizer/ax",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "Localizer",
+      "view": "ax",
+      "source": "Unterschenkel/img_Localizer",
+      "path": "images/Unterschenkel/img_Localizer/ax.png",
+      "sha256": "c36b86b3ca3365a62c3d71b0aacf76504e2b67b6cc15f90137a2c647aa1834ab",
+      "bytes": 103240,
+      "width": 411,
+      "height": 245
+    },
+    {
+      "id": "Unterschenkel/img_Localizer/sag",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "Localizer",
+      "view": "sag",
+      "source": "Unterschenkel/img_Localizer",
+      "path": "images/Unterschenkel/img_Localizer/sag.png",
+      "sha256": "fb2f51c5f3227cd6d8aef58aa3dfd889b4b86ccf48c742b169ca335d469c2734",
+      "bytes": 339428,
+      "width": 335,
+      "height": 1127
     }
   ]
 }

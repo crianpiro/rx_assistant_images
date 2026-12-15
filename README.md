@@ -10,6 +10,8 @@ change is overwritten by the next publish.
 - `catalog.json` lists every image with its protocol, sequence, path, SHA-256,
   size in bytes and pixel dimensions.
 - `images/<Protocol>/<image>.png` are the images, at the paths given in the catalog.
+  `images/<Protocol>/<image>/<view>.png` are single views cropped from a
+  composite image; their catalog entries add `view` and `source`.
 
 The files are served with GitHub Pages, for example
 `https://<owner>.github.io/<repository>/catalog.json`.
