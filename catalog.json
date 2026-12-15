@@ -1,0 +1,1311 @@
+{
+  "schemaVersion": 1,
+  "description": "Approved synthetic MRT teaching images. Paths are relative to the repository root.",
+  "count": 102,
+  "protocols": [
+    {
+      "protocol": "Akustikus_AKN",
+      "protocolName": "Akustikus (AKN)",
+      "count": 2
+    },
+    {
+      "protocol": "Arteriitis",
+      "protocolName": "Arteriitis",
+      "count": 3
+    },
+    {
+      "protocol": "BWS",
+      "protocolName": "BWS",
+      "count": 1
+    },
+    {
+      "protocol": "Carotiden_Angio",
+      "protocolName": "Carotiden Angio",
+      "count": 2
+    },
+    {
+      "protocol": "Daumen",
+      "protocolName": "Daumen",
+      "count": 3
+    },
+    {
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "count": 5
+    },
+    {
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "count": 10
+    },
+    {
+      "protocol": "Epilepsie",
+      "protocolName": "Epilepsie",
+      "count": 2
+    },
+    {
+      "protocol": "Fuss",
+      "protocolName": "Fuß",
+      "count": 1
+    },
+    {
+      "protocol": "Gesichtsschaedel",
+      "protocolName": "Gesichtsschädel",
+      "count": 2
+    },
+    {
+      "protocol": "HWS",
+      "protocolName": "HWS",
+      "count": 3
+    },
+    {
+      "protocol": "Hals",
+      "protocolName": "Hals",
+      "count": 3
+    },
+    {
+      "protocol": "Huefte",
+      "protocolName": "Hüfte",
+      "count": 3
+    },
+    {
+      "protocol": "Humerus",
+      "protocolName": "Humerus",
+      "count": 1
+    },
+    {
+      "protocol": "ISG",
+      "protocolName": "ISG",
+      "count": 1
+    },
+    {
+      "protocol": "Knie",
+      "protocolName": "Knie",
+      "count": 2
+    },
+    {
+      "protocol": "Kognitive_Einschraenkung_Demenz",
+      "protocolName": "Kognitive Einschränkung (demencia)",
+      "count": 1
+    },
+    {
+      "protocol": "Kognitive_Einschraenkung_Parkinson",
+      "protocolName": "Kognitive Einschränkung (Parkinson)",
+      "count": 1
+    },
+    {
+      "protocol": "LWS",
+      "protocolName": "LWS",
+      "count": 2
+    },
+    {
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "count": 6
+    },
+    {
+      "protocol": "Multiple_Sklerose",
+      "protocolName": "Multiple Sklerose",
+      "count": 1
+    },
+    {
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "count": 5
+    },
+    {
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "count": 8
+    },
+    {
+      "protocol": "OSG",
+      "protocolName": "OSG",
+      "count": 1
+    },
+    {
+      "protocol": "Orbita",
+      "protocolName": "Orbita",
+      "count": 1
+    },
+    {
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "count": 7
+    },
+    {
+      "protocol": "Plexus_brachialis",
+      "protocolName": "Plexus brachialis",
+      "count": 2
+    },
+    {
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "count": 3
+    },
+    {
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "count": 4
+    },
+    {
+      "protocol": "Sakrum",
+      "protocolName": "Sakrum",
+      "count": 1
+    },
+    {
+      "protocol": "Schulter",
+      "protocolName": "Schulter",
+      "count": 2
+    },
+    {
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "count": 5
+    },
+    {
+      "protocol": "Sternum",
+      "protocolName": "Sternum",
+      "count": 1
+    },
+    {
+      "protocol": "Stroke",
+      "protocolName": "Stroke",
+      "count": 1
+    },
+    {
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "count": 5
+    },
+    {
+      "protocol": "Vorfuss",
+      "protocolName": "Vorfuß",
+      "count": 1
+    }
+  ],
+  "images": [
+    {
+      "id": "Akustikus_AKN/img_DWI_ADC",
+      "protocol": "Akustikus_AKN",
+      "protocolName": "Akustikus (AKN)",
+      "sequence": "DWI + ADC",
+      "path": "images/Akustikus_AKN/img_DWI_ADC.png",
+      "sha256": "0f8b26ffadb995a24a73966e37fc0547bbe249429d103bf4cc6560e109507034",
+      "bytes": 1581025,
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "id": "Akustikus_AKN/img_T1_TSE_KM_ax",
+      "protocol": "Akustikus_AKN",
+      "protocolName": "Akustikus (AKN)",
+      "sequence": "T1 TSE + KM ax",
+      "path": "images/Akustikus_AKN/img_T1_TSE_KM_ax.png",
+      "sha256": "061369c391648571cf8736230015e12f46aa52bcd11febd36d06544cbb64f942",
+      "bytes": 667321,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Arteriitis/img_T1_FS_Black-Blood_de_alta_resolucion_KM",
+      "protocol": "Arteriitis",
+      "protocolName": "Arteriitis",
+      "sequence": "T1 FS Black-Blood de alta resolución + KM",
+      "path": "images/Arteriitis/img_T1_FS_Black-Blood_de_alta_resolucion_KM.png",
+      "sha256": "874eabd067b65a29e5d049df1643e2c4a646fa72a904cac22f4809c42afa751e",
+      "bytes": 149534,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Arteriitis/img_T1_TSE_nativ",
+      "protocol": "Arteriitis",
+      "protocolName": "Arteriitis",
+      "sequence": "T1 TSE nativ",
+      "path": "images/Arteriitis/img_T1_TSE_nativ.png",
+      "sha256": "ca86d20f4fbe7cc1c83354122c96db56686993b34d6e8c8e4615684f4edccb42",
+      "bytes": 204962,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Arteriitis/img_T2_FS_STIR",
+      "protocol": "Arteriitis",
+      "protocolName": "Arteriitis",
+      "sequence": "T2 FS / STIR",
+      "path": "images/Arteriitis/img_T2_FS_STIR.png",
+      "sha256": "54ba5baf61dfb33d90e15b0e41ba352d108eb3f46d9ebd346706da6308d581d3",
+      "bytes": 188538,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "BWS/img_T1_TSE_FS_KM_sag_ax",
+      "protocol": "BWS",
+      "protocolName": "BWS",
+      "sequence": "T1 TSE FS + KM sag/ax",
+      "path": "images/BWS/img_T1_TSE_FS_KM_sag_ax.png",
+      "sha256": "4296c60b37531ef664bf98e9f5c0b2fcd06ef72487bee5a81dcfb7a040240bb5",
+      "bytes": 221260,
+      "width": 424,
+      "height": 413
+    },
+    {
+      "id": "Carotiden_Angio/img_2D_TOF-MRA",
+      "protocol": "Carotiden_Angio",
+      "protocolName": "Carotiden Angio",
+      "sequence": "2D TOF-MRA",
+      "path": "images/Carotiden_Angio/img_2D_TOF-MRA.png",
+      "sha256": "797968b0250e50f5253e00453143995ac8fdb14cc73557f504fa124e5b6af6ac",
+      "bytes": 72797,
+      "width": 416,
+      "height": 412
+    },
+    {
+      "id": "Carotiden_Angio/img_T2_Black-Blood",
+      "protocol": "Carotiden_Angio",
+      "protocolName": "Carotiden Angio",
+      "sequence": "T2 Black-Blood",
+      "path": "images/Carotiden_Angio/img_T2_Black-Blood.png",
+      "sha256": "2223130e2da00e9f647eabad75f9bb8513186f7c70f71370d25acd78f76e3937",
+      "bytes": 183266,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Daumen/img_PD_TSE_FS_kor_sag_ax",
+      "protocol": "Daumen",
+      "protocolName": "Daumen",
+      "sequence": "PD TSE FS kor/sag/ax",
+      "path": "images/Daumen/img_PD_TSE_FS_kor_sag_ax.png",
+      "sha256": "feb04bb7e9ea80b11b8b77c8ac7d74c535e1aaf363c6ad7f82f8cbb1099997a1",
+      "bytes": 182429,
+      "width": 443,
+      "height": 444
+    },
+    {
+      "id": "Daumen/img_PD_TSE_kor_sag_ax",
+      "protocol": "Daumen",
+      "protocolName": "Daumen",
+      "sequence": "PD TSE kor/sag/ax",
+      "path": "images/Daumen/img_PD_TSE_kor_sag_ax.png",
+      "sha256": "59349ba68ceae3647c8b90e77ebbe36cc2e37121589ea10840aa06acdb47eda6",
+      "bytes": 185681,
+      "width": 443,
+      "height": 444
+    },
+    {
+      "id": "Daumen/img_T2_TSE_FS_kor_sag_ax",
+      "protocol": "Daumen",
+      "protocolName": "Daumen",
+      "sequence": "T2 TSE FS kor/sag/ax",
+      "path": "images/Daumen/img_T2_TSE_FS_kor_sag_ax.png",
+      "sha256": "9bd5c3601435e753eb36cfaff057b52e7b568fbbf8745ccf6b2ed3e592d710c1",
+      "bytes": 1196951,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Endometriose/img_T1_3D_Dixon",
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "sequence": "T1 3D Dixon (opc.)",
+      "path": "images/Endometriose/img_T1_3D_Dixon.png",
+      "sha256": "a0ce34bb7b669c091b0f6c31231f19c8f59217d717dd7a907971d53078f4a33b",
+      "bytes": 145693,
+      "width": 362,
+      "height": 271
+    },
+    {
+      "id": "Endometriose/img_T1_3D_GRE_FS_antes_de_KM",
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "sequence": "T1 3D GRE FS antes de KM (opc.)",
+      "path": "images/Endometriose/img_T1_3D_GRE_FS_antes_de_KM.png",
+      "sha256": "0fe09222554304958f2224f4b48d3f51d697d2c3491ba85e8ac5800f30a54924",
+      "bytes": 122793,
+      "width": 362,
+      "height": 272
+    },
+    {
+      "id": "Endometriose/img_T1_TSE_FS_KM_ax_alternativa",
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "sequence": "T1 TSE FS + KM ax (alternativa)",
+      "path": "images/Endometriose/img_T1_TSE_FS_KM_ax_alternativa.png",
+      "sha256": "4d57a7271d9f605b1ee65716f411dd39dcfce92436a02c29f6887ec4c510558e",
+      "bytes": 140859,
+      "width": 362,
+      "height": 272
+    },
+    {
+      "id": "Endometriose/img_T1_TSE_GRE_ax_con_FS",
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "sequence": "T1 TSE/GRE ax con FS",
+      "path": "images/Endometriose/img_T1_TSE_GRE_ax_con_FS.png",
+      "sha256": "f1c4442cdb723c3190c5106a55c23f4d209957a44763ab1d37d7250b3fde5a88",
+      "bytes": 137857,
+      "width": 362,
+      "height": 271
+    },
+    {
+      "id": "Endometriose/img_T2_TSE_kor-oblicuo",
+      "protocol": "Endometriose",
+      "protocolName": "Endometriose",
+      "sequence": "T2 TSE kor-oblicuo",
+      "path": "images/Endometriose/img_T2_TSE_kor-oblicuo.png",
+      "sha256": "2d99057872e061bdfedc8cb93c1e4cd4f926989d0b7256ac6a2c5bdebaa65f37",
+      "bytes": 99781,
+      "width": 409,
+      "height": 420
+    },
+    {
+      "id": "Enterographie/img_ADC",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "ADC",
+      "path": "images/Enterographie/img_ADC.png",
+      "sha256": "ab41aa38e679b8282d8d68f3971c46970d4019ce1301fe2945be0d33bad916d3",
+      "bytes": 120114,
+      "width": 315,
+      "height": 311
+    },
+    {
+      "id": "Enterographie/img_Cine-bSSFP_kor",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "Cine-bSSFP kor",
+      "path": "images/Enterographie/img_Cine-bSSFP_kor.png",
+      "sha256": "e7fc6efd02feaac378fea744d404dbdce2073037327b94cf33fd972f956a60b2",
+      "bytes": 130387,
+      "width": 315,
+      "height": 312
+    },
+    {
+      "id": "Enterographie/img_DWI_EPI",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "DWI EPI",
+      "path": "images/Enterographie/img_DWI_EPI.png",
+      "sha256": "a94885e980a33ffcb705969cf29f6b327e314eb86cca1228fa5ef2d4e6f46120",
+      "bytes": 89770,
+      "width": 316,
+      "height": 311
+    },
+    {
+      "id": "Enterographie/img_HASTE_SSFSE_ax",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "HASTE/SSFSE ax",
+      "path": "images/Enterographie/img_HASTE_SSFSE_ax.png",
+      "sha256": "bff9da4f0d03c9c821d8e66011c0ded855d6aaf30bfd5a5374884725b32caa96",
+      "bytes": 1953943,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Enterographie/img_Localizer",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "Localizer",
+      "path": "images/Enterographie/img_Localizer.png",
+      "sha256": "8bf65c696051db9a486cd22292150faf5bb0d9240e33754fe4fb4bcadb3ed8f0",
+      "bytes": 115555,
+      "width": 315,
+      "height": 312
+    },
+    {
+      "id": "Enterographie/img_T1_3D_Dixon_antes_de_KM_kor",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "T1 3D Dixon antes de KM kor",
+      "path": "images/Enterographie/img_T1_3D_Dixon_antes_de_KM_kor.png",
+      "sha256": "a8caf2b1ecbf81e2e001ed5e22759cfbde1c96d57f1f6d6af5e484f0d82dfda9",
+      "bytes": 1817739,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Enterographie/img_T1_3D_GRE_FS_KM_kor_ax",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "T1 3D GRE FS + KM kor/ax",
+      "path": "images/Enterographie/img_T1_3D_GRE_FS_KM_kor_ax.png",
+      "sha256": "c770eb5148f316bf40bc66a24e438a672fc55f5ddd9f1a5b432f515a2739f677",
+      "bytes": 139150,
+      "width": 315,
+      "height": 312
+    },
+    {
+      "id": "Enterographie/img_T1_3D_GRE_FS_fase_tardia_kor",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "T1 3D GRE FS fase tardía kor (opc.)",
+      "path": "images/Enterographie/img_T1_3D_GRE_FS_fase_tardia_kor.png",
+      "sha256": "74d434e91c559f50b0bdcc78b42d029ce7cbe659e48bc3ffc280c4446c1fe549",
+      "bytes": 170930,
+      "width": 315,
+      "height": 312
+    },
+    {
+      "id": "Enterographie/img_T2_TSE_FS_ax_kor",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "T2 TSE FS ax/kor",
+      "path": "images/Enterographie/img_T2_TSE_FS_ax_kor.png",
+      "sha256": "e9183625ecfd53d3a2adfe2952d3ca167f7558c6e451ee05fe77ef5f180735f9",
+      "bytes": 145533,
+      "width": 315,
+      "height": 312
+    },
+    {
+      "id": "Enterographie/img_T2_TSE_ax",
+      "protocol": "Enterographie",
+      "protocolName": "Enterographie",
+      "sequence": "T2 TSE ax",
+      "path": "images/Enterographie/img_T2_TSE_ax.png",
+      "sha256": "17e9d73b5888c80a57283e6329f247aab4965041caebbc821d9a99176bacf5ae",
+      "bytes": 146494,
+      "width": 315,
+      "height": 312
+    },
+    {
+      "id": "Epilepsie/img_3D_T1_MPRAGE_IR-GRE",
+      "protocol": "Epilepsie",
+      "protocolName": "Epilepsie",
+      "sequence": "3D T1 (MPRAGE/IR-GRE)",
+      "path": "images/Epilepsie/img_3D_T1_MPRAGE_IR-GRE.png",
+      "sha256": "8df0366f93a7e7cd8c69a70f8ba12117bc2782bda812beb10d97855fec9f8130",
+      "bytes": 208410,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Epilepsie/img_T1_FS_KM",
+      "protocol": "Epilepsie",
+      "protocolName": "Epilepsie",
+      "sequence": "T1 FS + KM",
+      "path": "images/Epilepsie/img_T1_FS_KM.png",
+      "sha256": "d6fc13a66aacf17ead521ad9040b139f7ca6d76ae131403650952070be5f4c34",
+      "bytes": 182508,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Fuss/img_3D_T1_GRE_FS_KM",
+      "protocol": "Fuss",
+      "protocolName": "Fuß",
+      "sequence": "3D T1 GRE FS + KM",
+      "path": "images/Fuss/img_3D_T1_GRE_FS_KM.png",
+      "sha256": "3d9e0181b50d437f256779e5f850bb6cdbee921f2ff0c7f0157d40080673f845",
+      "bytes": 513666,
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "id": "Gesichtsschaedel/img_3D_T1_KM",
+      "protocol": "Gesichtsschaedel",
+      "protocolName": "Gesichtsschädel",
+      "sequence": "3D T1 + KM (opc.)",
+      "path": "images/Gesichtsschaedel/img_3D_T1_KM.png",
+      "sha256": "cabf49ff4a422081b3f5afb0f3344b4dcfa2ca5a210a1c80d25670fda40e1e75",
+      "bytes": 197806,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Gesichtsschaedel/img_T1_TSE_kor",
+      "protocol": "Gesichtsschaedel",
+      "protocolName": "Gesichtsschädel",
+      "sequence": "T1 TSE kor",
+      "path": "images/Gesichtsschaedel/img_T1_TSE_kor.png",
+      "sha256": "c1cecf0ec0e03b3fd250066edeca2d9c60c199c54f7d48c3fae062e56bac756e",
+      "bytes": 201526,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "HWS/img_T2_GRE_ax",
+      "protocol": "HWS",
+      "protocolName": "HWS",
+      "sequence": "T2 GRE ax",
+      "path": "images/HWS/img_T2_GRE_ax.png",
+      "sha256": "34f42a4abd8f0e0d9bd2e8f17528568d667afc53827ec61843347425c286806e",
+      "bytes": 167823,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "HWS/img_T2_TSE_ax",
+      "protocol": "HWS",
+      "protocolName": "HWS",
+      "sequence": "T2 TSE ax",
+      "path": "images/HWS/img_T2_TSE_ax.png",
+      "sha256": "40596e2e747433c25a2377f58ab1497f60c2221ff03605fad6865487e9492135",
+      "bytes": 98838,
+      "width": 417,
+      "height": 403
+    },
+    {
+      "id": "HWS/img_T2_TSE_kor",
+      "protocol": "HWS",
+      "protocolName": "HWS",
+      "sequence": "T2 TSE kor",
+      "path": "images/HWS/img_T2_TSE_kor.png",
+      "sha256": "7ef1c1eb37c7a3bf556eca7ab88a25ba438df69b0730acb8f52db70a16a3da54",
+      "bytes": 97219,
+      "width": 414,
+      "height": 403
+    },
+    {
+      "id": "Hals/img_STIR_kor",
+      "protocol": "Hals",
+      "protocolName": "Hals",
+      "sequence": "STIR kor",
+      "path": "images/Hals/img_STIR_kor.png",
+      "sha256": "92b2fc393f08aff86a523ed571b019e06c003a72fa026242676ad1e92fa767e3",
+      "bytes": 200278,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Hals/img_T1_FS_KM_ax",
+      "protocol": "Hals",
+      "protocolName": "Hals",
+      "sequence": "T1 FS + KM ax",
+      "path": "images/Hals/img_T1_FS_KM_ax.png",
+      "sha256": "d7a91878620635f0a9fae27bd56da0d12782704c0e5f46ad9c541372898672f0",
+      "bytes": 156918,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Hals/img_T1_TSE_kor",
+      "protocol": "Hals",
+      "protocolName": "Hals",
+      "sequence": "T1 TSE kor",
+      "path": "images/Hals/img_T1_TSE_kor.png",
+      "sha256": "5fa3c8611b6c079d3a290594440784beb2cb35f472a8ada701c491fe6288c06b",
+      "bytes": 190339,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Huefte/img_MR-Artrografia_T1_FS",
+      "protocol": "Huefte",
+      "protocolName": "Hüfte",
+      "sequence": "MR-Artrografía T1 FS (opc.)",
+      "path": "images/Huefte/img_MR-Artrografia_T1_FS.png",
+      "sha256": "2d4299c835999eb3612731c88a23b3a11fc4b3594322bda9cb17b473ee4afbae",
+      "bytes": 140524,
+      "width": 362,
+      "height": 272
+    },
+    {
+      "id": "Huefte/img_PD_TSE_FS_sag",
+      "protocol": "Huefte",
+      "protocolName": "Hüfte",
+      "sequence": "PD TSE FS sag",
+      "path": "images/Huefte/img_PD_TSE_FS_sag.png",
+      "sha256": "6e3c57be27aed6d9dae61bef002b49c895bad2a26781ed7d8fc26f8368d4b9ea",
+      "bytes": 144151,
+      "width": 362,
+      "height": 271
+    },
+    {
+      "id": "Huefte/img_STIR_ax",
+      "protocol": "Huefte",
+      "protocolName": "Hüfte",
+      "sequence": "STIR ax",
+      "path": "images/Huefte/img_STIR_ax.png",
+      "sha256": "7c0365a81f0e7ad1a5308e01a29325974eba44ee6081b9cfbfc13c3881641aac",
+      "bytes": 98028,
+      "width": 508,
+      "height": 336
+    },
+    {
+      "id": "Humerus/img_3D_T1_GRE",
+      "protocol": "Humerus",
+      "protocolName": "Humerus",
+      "sequence": "3D T1 GRE (opc.)",
+      "path": "images/Humerus/img_3D_T1_GRE.png",
+      "sha256": "aa152a38cf9d18d1835f54b345fd61f9b158c2d1b6df706770adde59c03ab30d",
+      "bytes": 129815,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "ISG/img_STIR_kor-oblicuo",
+      "protocol": "ISG",
+      "protocolName": "ISG",
+      "sequence": "STIR kor-oblicuo",
+      "path": "images/ISG/img_STIR_kor-oblicuo.png",
+      "sha256": "bbed93f1e0ca0908cdc27eb955e7b29f295f45776e686b6bdda180c1ef6e30cd",
+      "bytes": 92208,
+      "width": 416,
+      "height": 411
+    },
+    {
+      "id": "Knie/img_T2_TSE_FS_sag_kor_ax",
+      "protocol": "Knie",
+      "protocolName": "Knie",
+      "sequence": "T2 TSE FS sag/kor/ax",
+      "path": "images/Knie/img_T2_TSE_FS_sag_kor_ax.png",
+      "sha256": "afba028362acb7a016889db7339dbfa8b1ac31025120563ba2be1be2e9e22f45",
+      "bytes": 170672,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Knie/img_T2star_GRE_ax_sag",
+      "protocol": "Knie",
+      "protocolName": "Knie",
+      "sequence": "T2* GRE ax/sag (opc.)",
+      "path": "images/Knie/img_T2star_GRE_ax_sag.png",
+      "sha256": "8cb3df8d2b29541fc3d5003ffeedfcdb9cbcfe2f8d4b49787718be5ac0888f23",
+      "bytes": 185558,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Kognitive_Einschraenkung_Demenz/img_3D_T1_MPRAGE_BRAVO_3D_TFE",
+      "protocol": "Kognitive_Einschraenkung_Demenz",
+      "protocolName": "Kognitive Einschränkung (demencia)",
+      "sequence": "3D T1 (MPRAGE/BRAVO/3D TFE)",
+      "path": "images/Kognitive_Einschraenkung_Demenz/img_3D_T1_MPRAGE_BRAVO_3D_TFE.png",
+      "sha256": "40df35e153f0320c2221a31f13accd6b235f20f08d5fb2d68366cc18c887ecd9",
+      "bytes": 98016,
+      "width": 416,
+      "height": 401
+    },
+    {
+      "id": "Kognitive_Einschraenkung_Parkinson/img_3D_T1",
+      "protocol": "Kognitive_Einschraenkung_Parkinson",
+      "protocolName": "Kognitive Einschränkung (Parkinson)",
+      "sequence": "3D T1",
+      "path": "images/Kognitive_Einschraenkung_Parkinson/img_3D_T1.png",
+      "sha256": "d019006444eca559df846f979e4763c274bf6abe4484973f198791d98cbee901",
+      "bytes": 84186,
+      "width": 413,
+      "height": 411
+    },
+    {
+      "id": "LWS/img_T1_TSE_FS_KM_sag_ax",
+      "protocol": "LWS",
+      "protocolName": "LWS",
+      "sequence": "T1 TSE FS + KM sag/ax",
+      "path": "images/LWS/img_T1_TSE_FS_KM_sag_ax.png",
+      "sha256": "384499c1bff4de38c5e61fa1d8053aaf28e6dc671c36183aa391bacea2eb5249",
+      "bytes": 191653,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "LWS/img_T1_TSE_sag_ax",
+      "protocol": "LWS",
+      "protocolName": "LWS",
+      "sequence": "T1 TSE sag/ax",
+      "path": "images/LWS/img_T1_TSE_sag_ax.png",
+      "sha256": "9321d1441091fe4e338447e598b80e732ddc54df1be7b2d6257c5018878d2cec",
+      "bytes": 191656,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Leber/img_MR-Elastographie",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "MR-Elastographie",
+      "path": "images/Leber/img_MR-Elastographie.png",
+      "sha256": "2f29a7d918e6c8f22e82be6b25c44a32673827be05292dc0862120279ac1f175",
+      "bytes": 1416661,
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "id": "Leber/img_T1_3D_GRE_FS_antes_de_KM",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "T1 3D GRE FS antes de KM",
+      "path": "images/Leber/img_T1_3D_GRE_FS_antes_de_KM.png",
+      "sha256": "d2563f5af16ba03f404fe246f0ea315bde05ba7886f22be950ba1df8f67025de",
+      "bytes": 1348488,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Leber/img_T1_3D_GRE_FS_fase_arterial",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "T1 3D GRE FS fase arterial",
+      "path": "images/Leber/img_T1_3D_GRE_FS_fase_arterial.png",
+      "sha256": "adbe69581151aa587ad73cae117b6dceff3273b39a462dda056c8fea40eb17b6",
+      "bytes": 576953,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "T1 3D GRE FS fase hepatobiliar ax/kor",
+      "path": "images/Leber/img_T1_3D_GRE_FS_fase_hepatobiliar_ax_kor.png",
+      "sha256": "0b416b568f0b7fc8c2e0cdc1cb764ecdabf585f54d06f4c33c3c9eecc41ab782",
+      "bytes": 351275,
+      "width": 1250,
+      "height": 623
+    },
+    {
+      "id": "Leber/img_T1_3D_GRE_FS_fase_portal",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "T1 3D GRE FS fase portal",
+      "path": "images/Leber/img_T1_3D_GRE_FS_fase_portal.png",
+      "sha256": "dc3423772917a579c6183f4a13ca76b6c7e831d5477b71760ff8a8e6fd68a1d7",
+      "bytes": 99002,
+      "width": 280,
+      "height": 281
+    },
+    {
+      "id": "Leber/img_T2_HASTE_FS",
+      "protocol": "Leber",
+      "protocolName": "Leber",
+      "sequence": "T2 HASTE FS",
+      "path": "images/Leber/img_T2_HASTE_FS.png",
+      "sha256": "a4414c7f125310d6dba3f1781e0519522475e71ec9ffda17b3222c6637c40133",
+      "bytes": 87024,
+      "width": 508,
+      "height": 337
+    },
+    {
+      "id": "Multiple_Sklerose/img_T1_TSE_nativ",
+      "protocol": "Multiple_Sklerose",
+      "protocolName": "Multiple Sklerose",
+      "sequence": "T1 TSE nativ",
+      "path": "images/Multiple_Sklerose/img_T1_TSE_nativ.png",
+      "sha256": "cfb7e383933404614857f05986e3002b389605c8fde02526dd4406bb1728d0a7",
+      "bytes": 161119,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Nebenniere/img_Localizer",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "Localizer",
+      "path": "images/Nebenniere/img_Localizer.png",
+      "sha256": "6a75f81e8399bb41f1f4a9cd0d02430074502304801b22db3506a9d3d0054f49",
+      "bytes": 136356,
+      "width": 362,
+      "height": 272
+    },
+    {
+      "id": "Nebenniere/img_T1_3D_GRE_FS_antes_de_KM",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "T1 3D GRE FS antes de KM",
+      "path": "images/Nebenniere/img_T1_3D_GRE_FS_antes_de_KM.png",
+      "sha256": "5f4707037760076d7129a50521108902577e3265c5b85acf222221d48ed953d5",
+      "bytes": 84257,
+      "width": 509,
+      "height": 337
+    },
+    {
+      "id": "Nebenniere/img_T1_3D_GRE_FS_kor_KM",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "T1 3D GRE FS kor + KM",
+      "path": "images/Nebenniere/img_T1_3D_GRE_FS_kor_KM.png",
+      "sha256": "b0d0a0b98a17a90e2b83a703a6e2663df95091f71be28ff5a69bfd99e6082cbb",
+      "bytes": 140264,
+      "width": 362,
+      "height": 272
+    },
+    {
+      "id": "Nebenniere/img_T1_TSE_ax",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "T1 TSE ax",
+      "path": "images/Nebenniere/img_T1_TSE_ax.png",
+      "sha256": "c8767a5adee7144862d21ccec46ff7308bb0c0d543a6f4e40c2c010873ed214a",
+      "bytes": 101409,
+      "width": 509,
+      "height": 336
+    },
+    {
+      "id": "Nebenniere/img_T2star_GRE",
+      "protocol": "Nebenniere",
+      "protocolName": "Nebenniere",
+      "sequence": "T2* GRE (opc.)",
+      "path": "images/Nebenniere/img_T2star_GRE.png",
+      "sha256": "f25c9d8ab5624e56c1f9d8629dfc33ba2707f9cdc528b0a19d7ce58496ea964c",
+      "bytes": 2182135,
+      "width": 1450,
+      "height": 1085
+    },
+    {
+      "id": "Niere/img_DWI",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "DWI",
+      "path": "images/Niere/img_DWI.png",
+      "sha256": "d313c8366786ecebbfbb9b521105cf0f32bf3e024afc3a1eafd9aeadb96c1499",
+      "bytes": 453518,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Niere/img_HASTE_SSFSE_ax_kor",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "HASTE/SSFSE ax/kor",
+      "path": "images/Niere/img_HASTE_SSFSE_ax_kor.png",
+      "sha256": "6a7b08c385e4f737ff35cbd7148ec1ea78e4949aa6e8f86063a4f5b939ab8ab8",
+      "bytes": 78765,
+      "width": 682,
+      "height": 339
+    },
+    {
+      "id": "Niere/img_STIR_kor",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "STIR kor (opc.)",
+      "path": "images/Niere/img_STIR_kor.png",
+      "sha256": "77bc69e0e6b84667fbc98c51bde4442a289db228cc646152672fc23d4d1c6b02",
+      "bytes": 93866,
+      "width": 509,
+      "height": 337
+    },
+    {
+      "id": "Niere/img_T1_3D_GRE_FS_antes_de_KM",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "T1 3D GRE FS antes de KM",
+      "path": "images/Niere/img_T1_3D_GRE_FS_antes_de_KM.png",
+      "sha256": "ad32a79f19ec49a197b6f1509398d79e7d15aaf6d16c017c46022818e356e4a4",
+      "bytes": 480000,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Niere/img_T1_3D_GRE_FS_fase_corticomedular",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "T1 3D GRE FS fase corticomedular",
+      "path": "images/Niere/img_T1_3D_GRE_FS_fase_corticomedular.png",
+      "sha256": "28ab49080bb659a4a7438e311222f7b97f8ee9c3668102f126d6b2b794de6118",
+      "bytes": 115538,
+      "width": 343,
+      "height": 229
+    },
+    {
+      "id": "Niere/img_T1_3D_GRE_FS_fase_nefrografica",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "T1 3D GRE FS fase nefrográfica",
+      "path": "images/Niere/img_T1_3D_GRE_FS_fase_nefrografica.png",
+      "sha256": "240033e55dedc30d0309f21fd6cb6a94be990ff6d87f445defedbcd0d524603e",
+      "bytes": 87143,
+      "width": 509,
+      "height": 336
+    },
+    {
+      "id": "Niere/img_T1_TSE_ax",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "T1 TSE ax",
+      "path": "images/Niere/img_T1_TSE_ax.png",
+      "sha256": "9065a65f3f60d54e2840c42a57ebbcac8aa4a56c4996f5dcb37db6b1d02c66d3",
+      "bytes": 105276,
+      "width": 509,
+      "height": 336
+    },
+    {
+      "id": "Niere/img_T2star_GRE",
+      "protocol": "Niere",
+      "protocolName": "Niere",
+      "sequence": "T2* GRE (opc.)",
+      "path": "images/Niere/img_T2star_GRE.png",
+      "sha256": "8138bcc660244ee8893ed79c056f7588c15574df7579df97a045578e2308246e",
+      "bytes": 98775,
+      "width": 508,
+      "height": 337
+    },
+    {
+      "id": "OSG/img_T2_TSE_FS_sag_ax",
+      "protocol": "OSG",
+      "protocolName": "OSG",
+      "sequence": "T2 TSE FS sag/ax",
+      "path": "images/OSG/img_T2_TSE_FS_sag_ax.png",
+      "sha256": "d3410cccaf30f57370ef3d8b41fb210e2b3a012576083dc92a69b589ef65671e",
+      "bytes": 2023631,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Orbita/img_T2_TSE",
+      "protocol": "Orbita",
+      "protocolName": "Orbita",
+      "sequence": "T2 TSE",
+      "path": "images/Orbita/img_T2_TSE.png",
+      "sha256": "1f28025d4449c80d7872beae2470296b37119940f1eb2db9eaf4479410cc513f",
+      "bytes": 210286,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Pankreas/img_ADC",
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "sequence": "ADC",
+      "path": "images/Pankreas/img_ADC.png",
+      "sha256": "f11d4da6e273668974091c8e0f5b4d6fa449f118e461fb870d1d9d173690a1af",
+      "bytes": 109090,
+      "width": 362,
+      "height": 271
+    },
+    {
+      "id": "Pankreas/img_DWI",
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "sequence": "DWI",
+      "path": "images/Pankreas/img_DWI.png",
+      "sha256": "7b04be7fbc38ee8ddacd6015263872befe5f164eacdc0e120e0be11f9c83da32",
+      "bytes": 88066,
+      "width": 362,
+      "height": 271
+    },
+    {
+      "id": "Pankreas/img_Sekretin-MRCP",
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "sequence": "Sekretin-MRCP",
+      "path": "images/Pankreas/img_Sekretin-MRCP.png",
+      "sha256": "6cae4df26bd0cd2a01709bab484328c5199a93023bc74ad28c15ba68cd3e4455",
+      "bytes": 125501,
+      "width": 362,
+      "height": 271
+    },
+    {
+      "id": "Pankreas/img_T1_3D_GRE_FS_antes_de_KM",
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "sequence": "T1 3D GRE FS antes de KM",
+      "path": "images/Pankreas/img_T1_3D_GRE_FS_antes_de_KM.png",
+      "sha256": "f3a10fff484cd44a0dbb5dc28ea44b2af074ae52510a04a67842a23134c029c7",
+      "bytes": 86373,
+      "width": 508,
+      "height": 337
+    },
+    {
+      "id": "Pankreas/img_T1_3D_GRE_FS_fase_pancreatica",
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "sequence": "T1 3D GRE FS fase pancreática",
+      "path": "images/Pankreas/img_T1_3D_GRE_FS_fase_pancreatica.png",
+      "sha256": "55a3fc847ea80fd47ac7f4e760f20a55988445ed844bc275f4a31fa8527b2dcc",
+      "bytes": 93498,
+      "width": 507,
+      "height": 337
+    },
+    {
+      "id": "Pankreas/img_T1_3D_GRE_FS_fase_tardia",
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "sequence": "T1 3D GRE FS fase tardía",
+      "path": "images/Pankreas/img_T1_3D_GRE_FS_fase_tardia.png",
+      "sha256": "1b9749112ec266f8d341464bf8f6352cf874057cc0edd29feeba5a4922799d25",
+      "bytes": 139372,
+      "width": 362,
+      "height": 272
+    },
+    {
+      "id": "Pankreas/img_T1_TSE_ax",
+      "protocol": "Pankreas",
+      "protocolName": "Pankreas",
+      "sequence": "T1 TSE ax",
+      "path": "images/Pankreas/img_T1_TSE_ax.png",
+      "sha256": "1268db325a2a8b7ae5b58302626818dbcacbe4366bb1fcee9295a63001ecc360",
+      "bytes": 99657,
+      "width": 507,
+      "height": 336
+    },
+    {
+      "id": "Plexus_brachialis/img_T1_TSE_FS_KM_ax_kor",
+      "protocol": "Plexus_brachialis",
+      "protocolName": "Plexus brachialis",
+      "sequence": "T1 TSE FS + KM ax/kor",
+      "path": "images/Plexus_brachialis/img_T1_TSE_FS_KM_ax_kor.png",
+      "sha256": "3ad8e6451d423adc689c1df48f9c7fa4f8a89847090634fce2f29abe1fe395df",
+      "bytes": 187982,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Plexus_brachialis/img_T2_TSE_FS_ax",
+      "protocol": "Plexus_brachialis",
+      "protocolName": "Plexus brachialis",
+      "sequence": "T2 TSE FS ax",
+      "path": "images/Plexus_brachialis/img_T2_TSE_FS_ax.png",
+      "sha256": "6ecc6eaf75403ab15b2cf54ec504d0a433b55293677aa797a19f25dcbc04bd87",
+      "bytes": 170020,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Prostata/img_DWI_ADC",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "DWI + ADC",
+      "path": "images/Prostata/img_DWI_ADC.png",
+      "sha256": "0113a92ea6d9b582859b3dd8019a78028cd7b529a466291d696292be023cf9e8",
+      "bytes": 219676,
+      "width": 444,
+      "height": 444
+    },
+    {
+      "id": "Prostata/img_DWI_con_b_ge_1400",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "DWI con b ≥ 1400",
+      "path": "images/Prostata/img_DWI_con_b_ge_1400.png",
+      "sha256": "b32465d6008b1e4619dcc10cc50b829bea8595edd4acc1d00ab2ae25d06dbddc",
+      "bytes": 168494,
+      "width": 444,
+      "height": 443
+    },
+    {
+      "id": "Prostata/img_Localizer",
+      "protocol": "Prostata",
+      "protocolName": "Prostata",
+      "sequence": "Localizer",
+      "path": "images/Prostata/img_Localizer.png",
+      "sha256": "6606e8712a1dee433ad155f3bc0112b7a753ca21c65d2266967f04eaeecbb352",
+      "bytes": 299309,
+      "width": 444,
+      "height": 444
+    },
+    {
+      "id": "Rektum/img_ADC",
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "sequence": "ADC",
+      "path": "images/Rektum/img_ADC.png",
+      "sha256": "804766b6dcb9404b876eeeb0457af7f45e1237ec99584b6a294a0b6c9bbc5afd",
+      "bytes": 75577,
+      "width": 415,
+      "height": 410
+    },
+    {
+      "id": "Rektum/img_Localizer",
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "sequence": "Localizer",
+      "path": "images/Rektum/img_Localizer.png",
+      "sha256": "89dbcfab7121d813241d96e1a9c25bd38bd90499758517bf15b90212cce8f101",
+      "bytes": 485280,
+      "width": 1859,
+      "height": 617
+    },
+    {
+      "id": "Rektum/img_T2_TSE_ax_con_FOV_grande",
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "sequence": "T2 TSE ax con FOV grande",
+      "path": "images/Rektum/img_T2_TSE_ax_con_FOV_grande.png",
+      "sha256": "09507d0d6e752f4d81e32b1c9faf277d3f19a59f80dde081e72b162e422a3a23",
+      "bytes": 99733,
+      "width": 415,
+      "height": 410
+    },
+    {
+      "id": "Rektum/img_T2_TSE_oblicuo-axial_tras_terapia",
+      "protocol": "Rektum",
+      "protocolName": "Rektum",
+      "sequence": "T2 TSE oblicuo-axial tras terapia",
+      "path": "images/Rektum/img_T2_TSE_oblicuo-axial_tras_terapia.png",
+      "sha256": "9b25d9cb2b8d150b658410379c2523e80195c6fe6f77305fa8a997aa4e741696",
+      "bytes": 156753,
+      "width": 510,
+      "height": 510
+    },
+    {
+      "id": "Sakrum/img_3D_T2_TSE",
+      "protocol": "Sakrum",
+      "protocolName": "Sakrum",
+      "sequence": "3D T2 TSE (opc.)",
+      "path": "images/Sakrum/img_3D_T2_TSE.png",
+      "sha256": "913cbad974832b14b3423112d83d480a03ba45cae52b51ef88a28416d4798127",
+      "bytes": 2170127,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Schulter/img_3D_PD_FS_3D_TSE",
+      "protocol": "Schulter",
+      "protocolName": "Schulter",
+      "sequence": "3D PD FS / 3D TSE (opc.)",
+      "path": "images/Schulter/img_3D_PD_FS_3D_TSE.png",
+      "sha256": "cd4c5a7ef980b16ea91aa2091b6bcf59c9c701e1945cee137c2ca2d7a1610b2f",
+      "bytes": 68336,
+      "width": 508,
+      "height": 337
+    },
+    {
+      "id": "Schulter/img_T1_TSE_FS_KM_ax_kor-oblicuo",
+      "protocol": "Schulter",
+      "protocolName": "Schulter",
+      "sequence": "T1 TSE FS + KM ax/kor-oblicuo",
+      "path": "images/Schulter/img_T1_TSE_FS_KM_ax_kor-oblicuo.png",
+      "sha256": "07492082e77563f5c8c574aaf4051a76417fbf08b1439fe30217001ebc6b96fe",
+      "bytes": 1886494,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Sella_Hypophyse/img_3D_T1_KM",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "3D T1 + KM",
+      "path": "images/Sella_Hypophyse/img_3D_T1_KM.png",
+      "sha256": "20393d0369763464598f14a407970adeda86549bb9f7bb7522b236482422307e",
+      "bytes": 204515,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Sella_Hypophyse/img_T1_TSE_KM_kor",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T1 TSE + KM kor",
+      "path": "images/Sella_Hypophyse/img_T1_TSE_KM_kor.png",
+      "sha256": "6245c0c32e7a024bb2cd731bdcea5e87de30796f6bf1a59987e237cf0f9f110f",
+      "bytes": 188634,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Sella_Hypophyse/img_T1_TSE_nativ_kor",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T1 TSE nativ kor",
+      "path": "images/Sella_Hypophyse/img_T1_TSE_nativ_kor.png",
+      "sha256": "cc729882038eec7815d25e8f4a27679fd0364be9c65590c19311331345f42e55",
+      "bytes": 181144,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Sella_Hypophyse/img_T1_dinamica_KM_kor",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T1 dinámica + KM kor",
+      "path": "images/Sella_Hypophyse/img_T1_dinamica_KM_kor.png",
+      "sha256": "ba6c72ea9c3aaae49461704d06cd2b8a2697539152d79e4f954dbb6698baf52f",
+      "bytes": 724697,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Sella_Hypophyse/img_T2_TSE_kor",
+      "protocol": "Sella_Hypophyse",
+      "protocolName": "Sella/Hypophyse",
+      "sequence": "T2 TSE kor",
+      "path": "images/Sella_Hypophyse/img_T2_TSE_kor.png",
+      "sha256": "fac6987c6337221648aee7ae8d713a72cc6777745b6778d73d2eb59a38cc29b6",
+      "bytes": 218188,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Sternum/img_T2_TSE_sag_ax",
+      "protocol": "Sternum",
+      "protocolName": "Sternum",
+      "sequence": "T2 TSE sag/ax",
+      "path": "images/Sternum/img_T2_TSE_sag_ax.png",
+      "sha256": "db8ea8c1964cee058d0d53edf8c8c3c313fc9a717ea3c06fad27b9cb6af97662",
+      "bytes": 227022,
+      "width": 443,
+      "height": 444
+    },
+    {
+      "id": "Stroke/img_ASL-Perfusion",
+      "protocol": "Stroke",
+      "protocolName": "Stroke",
+      "sequence": "ASL-Perfusion (opc.)",
+      "path": "images/Stroke/img_ASL-Perfusion.png",
+      "sha256": "04fc369edbb9cef9b89af4f6f896bde5ed90e44ed16b6eeaadff2f8dca7b7202",
+      "bytes": 122714,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Unterschenkel/img_DWI_EPI_ax",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "DWI EPI ax (opc.)",
+      "path": "images/Unterschenkel/img_DWI_EPI_ax.png",
+      "sha256": "2924ee3e5c6e9cc2917c585b4aacdf50fe74972fc119e9a373a44de1efdede5f",
+      "bytes": 108878,
+      "width": 362,
+      "height": 362
+    },
+    {
+      "id": "Unterschenkel/img_Localizer",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "Localizer",
+      "path": "images/Unterschenkel/img_Localizer.png",
+      "sha256": "1de1dd29c62e4c7c8366b704b270665790e8c50e7eacf166cf4927312792ecca",
+      "bytes": 1388546,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Unterschenkel/img_PD_TSE_FS_ax_kor_sag",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "PD TSE FS ax/kor/sag",
+      "path": "images/Unterschenkel/img_PD_TSE_FS_ax_kor_sag.png",
+      "sha256": "7a2126e0bfefe08202cb8b3b493b4643dee9d868c3a3da3c4303de076fde3306",
+      "bytes": 1442718,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Unterschenkel/img_T1_3D_GRE_FS_KM",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "T1 3D GRE FS + KM",
+      "path": "images/Unterschenkel/img_T1_3D_GRE_FS_KM.png",
+      "sha256": "a093dce97006e10f02c5bd68fdbd6bb75b6bc7ef63d6ca71e8bada2c0dbee424",
+      "bytes": 556957,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Unterschenkel/img_T1_TSE_FS_KM_ax_kor",
+      "protocol": "Unterschenkel",
+      "protocolName": "Unterschenkel",
+      "sequence": "T1 TSE FS + KM ax/kor (opc.)",
+      "path": "images/Unterschenkel/img_T1_TSE_FS_KM_ax_kor.png",
+      "sha256": "2087c5e5296446c3a09e0eac0bdafe20fc331a4fa54bed012bab9a93249bc917",
+      "bytes": 1398606,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": "Vorfuss/img_3D_T1_GRE_FS_KM",
+      "protocol": "Vorfuss",
+      "protocolName": "Vorfuß",
+      "sequence": "3D T1 GRE FS + KM",
+      "path": "images/Vorfuss/img_3D_T1_GRE_FS_KM.png",
+      "sha256": "2090d65ba6ffe886ba308aa2821f71ae4908ab79dcb7e20e62531180667ebccb",
+      "bytes": 606893,
+      "width": 1254,
+      "height": 1254
+    }
+  ]
+}

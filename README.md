@@ -1,0 +1,15 @@
+# Approved MRT teaching images
+
+Synthetic MRI teaching images for medical students and radiographers. They show
+normal anatomy and are illustrations, not patient data: do not use them for
+diagnosis.
+
+This repository is generated automatically. Do not edit it by hand: every
+change is overwritten by the next publish.
+
+- `catalog.json` lists every image with its protocol, sequence, path, SHA-256,
+  size in bytes and pixel dimensions.
+- `images/<Protocol>/<image>.png` are the images, at the paths given in the catalog.
+
+The files are served with GitHub Pages, for example
+`https://<owner>.github.io/<repository>/catalog.json`.
