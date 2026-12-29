@@ -1,6 +1,6 @@
-# MRI and X-ray teaching images
+# MRI, X-ray and CT teaching images
 
-Synthetic MRI and X-ray teaching images for medical students and radiographers. They show
+Synthetic MRI, X-ray and CT teaching images for medical students and radiographers. They show
 normal anatomy and are illustrations, not patient data: do not use them for
 diagnosis.
 
@@ -13,6 +13,8 @@ change is overwritten by the next publish.
   `images/<Protocol>/<image>/<view>.png` are single views cropped from a
   composite image; their catalog entries add `view` and `source`.
 - `images/RX/<body part>/<xray_id>.png` contains one X-ray projection per file.
+- `images/CT/<body part>/` contains one representative CT image per phase.
+  The catalog's `protocolId` groups images from the same CT examination.
 
 The files are served with GitHub Pages, for example
 `https://<owner>.github.io/<repository>/catalog.json`.
