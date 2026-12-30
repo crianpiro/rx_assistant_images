@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Synthetic MRI, X-ray and CT teaching images. \"approved\" tells whether an image passed its review. Paths are relative to the repository root.",
-  "count": 1046,
+  "count": 1081,
   "approved": 139,
   "protocols": [
     {
@@ -385,12 +385,18 @@
     {
       "protocol": "RX/Cadera",
       "protocolName": "Cadera",
-      "count": 1,
+      "count": 3,
       "approved": 0
     },
     {
       "protocol": "RX/Calcaneo",
       "protocolName": "Calcáneo",
+      "count": 2,
+      "approved": 0
+    },
+    {
+      "protocol": "RX/Cigoma_y_arco_cigomatico",
+      "protocolName": "Cigoma y arco cigomático",
       "count": 2,
       "approved": 0
     },
@@ -407,15 +413,21 @@
       "approved": 0
     },
     {
+      "protocol": "RX/Codo",
+      "protocolName": "Codo",
+      "count": 2,
+      "approved": 0
+    },
+    {
       "protocol": "RX/Columna_cervical",
       "protocolName": "Columna cervical",
-      "count": 4,
+      "count": 7,
       "approved": 0
     },
     {
       "protocol": "RX/Columna_lumbar",
       "protocolName": "Columna lumbar",
-      "count": 2,
+      "count": 4,
       "approved": 0
     },
     {
@@ -463,6 +475,12 @@
     {
       "protocol": "RX/Hombro",
       "protocolName": "Hombro",
+      "count": 7,
+      "approved": 0
+    },
+    {
+      "protocol": "RX/Huesos_propios_de_la_nariz",
+      "protocolName": "Huesos propios de la nariz",
       "count": 1,
       "approved": 0
     },
@@ -475,7 +493,13 @@
     {
       "protocol": "RX/Mano",
       "protocolName": "Mano",
-      "count": 1,
+      "count": 3,
+      "approved": 0
+    },
+    {
+      "protocol": "RX/Muneca",
+      "protocolName": "Muñeca",
+      "count": 3,
       "approved": 0
     },
     {
@@ -487,7 +511,7 @@
     {
       "protocol": "RX/Pie",
       "protocolName": "Pie",
-      "count": 4,
+      "count": 7,
       "approved": 0
     },
     {
@@ -505,13 +529,19 @@
     {
       "protocol": "RX/Rodilla",
       "protocolName": "Rodilla",
-      "count": 2,
+      "count": 6,
+      "approved": 0
+    },
+    {
+      "protocol": "RX/Tobillo",
+      "protocolName": "Tobillo",
+      "count": 3,
       "approved": 0
     },
     {
       "protocol": "RX/Torax",
       "protocolName": "Tórax",
-      "count": 1,
+      "count": 3,
       "approved": 0
     },
     {
@@ -5785,6 +5815,30 @@
       "approved": false
     },
     {
+      "id": "xray_hip_ap",
+      "protocol": "RX/Cadera",
+      "protocolName": "Cadera",
+      "sequence": "AP",
+      "path": "images/RX/Cadera/xray_hip_ap.png",
+      "sha256": "4414bd5700ab68f91073b389189a5cd7b7e3e865b9732e6f58e2bf43d57023e3",
+      "bytes": 2296020,
+      "width": 1199,
+      "height": 1312,
+      "approved": false
+    },
+    {
+      "id": "xray_hip_frog_lateral",
+      "protocol": "RX/Cadera",
+      "protocolName": "Cadera",
+      "sequence": "Lateral en rana (Lauenstein)",
+      "path": "images/RX/Cadera/xray_hip_frog_lateral.png",
+      "sha256": "808e2033273a9bb3a96ce3fe29894896c1ade5cb9ca8dfb7e6f3c92b53546542",
+      "bytes": 2174097,
+      "width": 1448,
+      "height": 1086,
+      "approved": false
+    },
+    {
       "id": "xray_hip_johansson",
       "protocol": "RX/Cadera",
       "protocolName": "Cadera",
@@ -5818,6 +5872,30 @@
       "bytes": 2255186,
       "width": 1448,
       "height": 1086,
+      "approved": false
+    },
+    {
+      "id": "xray_zygoma_jughandle",
+      "protocol": "RX/Cigoma_y_arco_cigomatico",
+      "protocolName": "Cigoma y arco cigomático",
+      "sequence": "Asa de cubo (axial)",
+      "path": "images/RX/Cigoma_y_arco_cigomatico/xray_zygoma_jughandle.png",
+      "sha256": "db8705d698dadbd04514c6366d33103fced3bf967559518797e918df116b4181",
+      "bytes": 1853055,
+      "width": 1448,
+      "height": 1086,
+      "approved": false
+    },
+    {
+      "id": "xray_zygoma_waters",
+      "protocol": "RX/Cigoma_y_arco_cigomatico",
+      "protocolName": "Cigoma y arco cigomático",
+      "sequence": "Waters PA semiaxial",
+      "path": "images/RX/Cigoma_y_arco_cigomatico/xray_zygoma_waters.png",
+      "sha256": "d4c20420683be4af238d111286741e8aaa4c9833f90655bf4ee2e070e18a8d33",
+      "bytes": 1975894,
+      "width": 1199,
+      "height": 1312,
       "approved": false
     },
     {
@@ -5857,6 +5935,42 @@
       "approved": false
     },
     {
+      "id": "xray_elbow_ap",
+      "protocol": "RX/Codo",
+      "protocolName": "Codo",
+      "sequence": "AP",
+      "path": "images/RX/Codo/xray_elbow_ap.png",
+      "sha256": "e78fc19481216c39f0e23ab150af2163eaebe3ae47f665ef01e4e221e6b2a066",
+      "bytes": 1902125,
+      "width": 1024,
+      "height": 1536,
+      "approved": false
+    },
+    {
+      "id": "xray_elbow_lateral",
+      "protocol": "RX/Codo",
+      "protocolName": "Codo",
+      "sequence": "Lateral",
+      "path": "images/RX/Codo/xray_elbow_lateral.png",
+      "sha256": "3cbeea539bc75d079f0499bd94e9ce4bafbff6437b03f2388eab126f4c137431",
+      "bytes": 1857038,
+      "width": 1536,
+      "height": 1024,
+      "approved": false
+    },
+    {
+      "id": "xray_cspine_ap",
+      "protocol": "RX/Columna_cervical",
+      "protocolName": "Columna cervical",
+      "sequence": "AP",
+      "path": "images/RX/Columna_cervical/xray_cspine_ap.png",
+      "sha256": "7e803ce260bbe0c718ea15ff15615cf56fc2201831f8ee5d2dbd3644636ab07f",
+      "bytes": 2054720,
+      "width": 1199,
+      "height": 1312,
+      "approved": false
+    },
+    {
       "id": "xray_cspine_extension",
       "protocol": "RX/Columna_cervical",
       "protocolName": "Columna cervical",
@@ -5881,6 +5995,18 @@
       "approved": false
     },
     {
+      "id": "xray_cspine_lateral",
+      "protocol": "RX/Columna_cervical",
+      "protocolName": "Columna cervical",
+      "sequence": "Lateral",
+      "path": "images/RX/Columna_cervical/xray_cspine_lateral.png",
+      "sha256": "10b020d980d00b62258feb1ab385da0da952d7d4bd0f8a77ff400abeff047b1f",
+      "bytes": 2154236,
+      "width": 1199,
+      "height": 1312,
+      "approved": false
+    },
+    {
       "id": "xray_cspine_oblique",
       "protocol": "RX/Columna_cervical",
       "protocolName": "Columna cervical",
@@ -5893,6 +6019,18 @@
       "approved": false
     },
     {
+      "id": "xray_cspine_odontoid",
+      "protocol": "RX/Columna_cervical",
+      "protocolName": "Columna cervical",
+      "sequence": "Boca abierta (odontoides)",
+      "path": "images/RX/Columna_cervical/xray_cspine_odontoid.png",
+      "sha256": "cf9bbc40a0c22a070f08250c371405ac58c031f56592042fb1ca41f9e4a54895",
+      "bytes": 2587871,
+      "width": 1536,
+      "height": 1024,
+      "approved": false
+    },
+    {
       "id": "xray_cspine_swimmers",
       "protocol": "RX/Columna_cervical",
       "protocolName": "Columna cervical",
@@ -5902,6 +6040,18 @@
       "bytes": 2230922,
       "width": 1086,
       "height": 1448,
+      "approved": false
+    },
+    {
+      "id": "xray_lspine_ap",
+      "protocol": "RX/Columna_lumbar",
+      "protocolName": "Columna lumbar",
+      "sequence": "AP",
+      "path": "images/RX/Columna_lumbar/xray_lspine_ap.png",
+      "sha256": "d62a86180a8eb20c8792251a350d55ef0459f7a9db42d32e0cf0df03ab934405",
+      "bytes": 2851980,
+      "width": 1024,
+      "height": 1536,
       "approved": false
     },
     {
@@ -5924,6 +6074,18 @@
       "path": "images/RX/Columna_lumbar/xray_lspine_flexion.png",
       "sha256": "4492b37d6933ab3999e1a33d4be1812e9c9a887eeaf2126a369f14d31fa57210",
       "bytes": 2150569,
+      "width": 1024,
+      "height": 1536,
+      "approved": false
+    },
+    {
+      "id": "xray_lspine_lateral",
+      "protocol": "RX/Columna_lumbar",
+      "protocolName": "Columna lumbar",
+      "sequence": "Lateral",
+      "path": "images/RX/Columna_lumbar/xray_lspine_lateral.png",
+      "sha256": "d5f172710e8100a7ab57a50a22219fe078a74f60837e7fc69163237ea4cb800b",
+      "bytes": 2239624,
       "width": 1024,
       "height": 1536,
       "approved": false
@@ -6109,6 +6271,78 @@
       "approved": false
     },
     {
+      "id": "xray_ac_joint_stress",
+      "protocol": "RX/Hombro",
+      "protocolName": "Hombro",
+      "sequence": "Articulación AC con carga (Zanca)",
+      "path": "images/RX/Hombro/xray_ac_joint_stress.png",
+      "sha256": "77677ae04ea7c343a3ddb6c8707e6c0857aa243c18966b0acf4f5f50d29e5a68",
+      "bytes": 2323211,
+      "width": 2173,
+      "height": 724,
+      "approved": false
+    },
+    {
+      "id": "xray_shoulder_ap",
+      "protocol": "RX/Hombro",
+      "protocolName": "Hombro",
+      "sequence": "AP estándar",
+      "path": "images/RX/Hombro/xray_shoulder_ap.png",
+      "sha256": "6b3301c1567e25b63e4d0686ca5e0e0b52d598f2e378b6b45a1d71db25b1d92d",
+      "bytes": 2262437,
+      "width": 1312,
+      "height": 1199,
+      "approved": false
+    },
+    {
+      "id": "xray_shoulder_axillary",
+      "protocol": "RX/Hombro",
+      "protocolName": "Hombro",
+      "sequence": "Axilar (Lawrence)",
+      "path": "images/RX/Hombro/xray_shoulder_axillary.png",
+      "sha256": "f41b1bf4b8bf02057c6a14fb7393d2321f9c943f48720a11c985273fa76a2111",
+      "bytes": 2090770,
+      "width": 1536,
+      "height": 1024,
+      "approved": false
+    },
+    {
+      "id": "xray_shoulder_grashey",
+      "protocol": "RX/Hombro",
+      "protocolName": "Hombro",
+      "sequence": "Grashey",
+      "path": "images/RX/Hombro/xray_shoulder_grashey.png",
+      "sha256": "1318c62931967fe91d4acd1b42806f42a9ea7585dc0fdd9070c3bd23e900b678",
+      "bytes": 2236414,
+      "width": 1312,
+      "height": 1199,
+      "approved": false
+    },
+    {
+      "id": "xray_shoulder_lateral_y",
+      "protocol": "RX/Hombro",
+      "protocolName": "Hombro",
+      "sequence": "Lateral en Y (Outlet)",
+      "path": "images/RX/Hombro/xray_shoulder_lateral_y.png",
+      "sha256": "deac293a418663e838f074fefdd9c5dea61f37e7fb6f20e67d7a2e3463b4c704",
+      "bytes": 2132040,
+      "width": 1149,
+      "height": 1368,
+      "approved": false
+    },
+    {
+      "id": "xray_shoulder_transthoracic",
+      "protocol": "RX/Hombro",
+      "protocolName": "Hombro",
+      "sequence": "Lateral transtorácica",
+      "path": "images/RX/Hombro/xray_shoulder_transthoracic.png",
+      "sha256": "795d5f34d726263f4730c8a1b156a4ff9b2393c3fda7727b17b7b077fa922e38",
+      "bytes": 2279307,
+      "width": 1086,
+      "height": 1448,
+      "approved": false
+    },
+    {
       "id": "xray_shoulder_westpoint",
       "protocol": "RX/Hombro",
       "protocolName": "Hombro",
@@ -6118,6 +6352,18 @@
       "bytes": 2159679,
       "width": 1536,
       "height": 1024,
+      "approved": false
+    },
+    {
+      "id": "xray_nasal_lateral",
+      "protocol": "RX/Huesos_propios_de_la_nariz",
+      "protocolName": "Huesos propios de la nariz",
+      "sequence": "Lateral",
+      "path": "images/RX/Huesos_propios_de_la_nariz/xray_nasal_lateral.png",
+      "sha256": "052860d045792618ea2357baf65c4c517437a7c8c7c4239833007625ec993656",
+      "bytes": 1866857,
+      "width": 1312,
+      "height": 1199,
       "approved": false
     },
     {
@@ -6154,6 +6400,66 @@
       "bytes": 1280371,
       "width": 887,
       "height": 1774,
+      "approved": false
+    },
+    {
+      "id": "xray_hand_oblique",
+      "protocol": "RX/Mano",
+      "protocolName": "Mano",
+      "sequence": "Oblicua",
+      "path": "images/RX/Mano/xray_hand_oblique.png",
+      "sha256": "d3aa633038631515debcee4a9ab5b9752d9fd9ddc97ed91c1c664031ddf72fea",
+      "bytes": 1731640,
+      "width": 1024,
+      "height": 1536,
+      "approved": false
+    },
+    {
+      "id": "xray_hand_pa",
+      "protocol": "RX/Mano",
+      "protocolName": "Mano",
+      "sequence": "PA (dorsopalmar)",
+      "path": "images/RX/Mano/xray_hand_pa.png",
+      "sha256": "6ab147fc1316d18b54221dfb7789176b3439753a59b7c520e5092e67a7bfd6a9",
+      "bytes": 1989516,
+      "width": 1122,
+      "height": 1402,
+      "approved": false
+    },
+    {
+      "id": "xray_wrist_lateral",
+      "protocol": "RX/Muneca",
+      "protocolName": "Muñeca",
+      "sequence": "Lateral",
+      "path": "images/RX/Muneca/xray_wrist_lateral.png",
+      "sha256": "39d7c339ce4d0ce1a9cf67328a8f198e83657f4f713f8e454b6cc872c4627f9f",
+      "bytes": 2227035,
+      "width": 1536,
+      "height": 1024,
+      "approved": false
+    },
+    {
+      "id": "xray_wrist_pa",
+      "protocol": "RX/Muneca",
+      "protocolName": "Muñeca",
+      "sequence": "PA",
+      "path": "images/RX/Muneca/xray_wrist_pa.png",
+      "sha256": "dd4c83bbb01645be0af6ec3297c8ce6bf560e45b4f62f722baf3ead7a1f0df71",
+      "bytes": 2302568,
+      "width": 1293,
+      "height": 1217,
+      "approved": false
+    },
+    {
+      "id": "xray_wrist_scaphoid",
+      "protocol": "RX/Muneca",
+      "protocolName": "Muñeca",
+      "sequence": "Escafoides (Stecher)",
+      "path": "images/RX/Muneca/xray_wrist_scaphoid.png",
+      "sha256": "d240fda3bc11654939b217d7823ed1308d5fc8b3cf16bd1febc041c8dde3860e",
+      "bytes": 2142480,
+      "width": 1312,
+      "height": 1199,
       "approved": false
     },
     {
@@ -6214,6 +6520,42 @@
       "bytes": 2430262,
       "width": 1403,
       "height": 1121,
+      "approved": false
+    },
+    {
+      "id": "xray_foot_ap",
+      "protocol": "RX/Pie",
+      "protocolName": "Pie",
+      "sequence": "AP (Dorsoplantar)",
+      "path": "images/RX/Pie/xray_foot_ap.png",
+      "sha256": "afad9443a0c5a5007fc2e44b84fb4da2c085f936a4bebefc5236b89eb6ec3258",
+      "bytes": 1574954,
+      "width": 1024,
+      "height": 1536,
+      "approved": false
+    },
+    {
+      "id": "xray_foot_lateral",
+      "protocol": "RX/Pie",
+      "protocolName": "Pie",
+      "sequence": "Lateral",
+      "path": "images/RX/Pie/xray_foot_lateral.png",
+      "sha256": "65896c3c8133061a2025b9e80b413226048281b3969676f4b2c26b27cfa036bb",
+      "bytes": 1778964,
+      "width": 1774,
+      "height": 887,
+      "approved": false
+    },
+    {
+      "id": "xray_foot_oblique",
+      "protocol": "RX/Pie",
+      "protocolName": "Pie",
+      "sequence": "Oblicua (medial)",
+      "path": "images/RX/Pie/xray_foot_oblique.png",
+      "sha256": "260fed0b9c5e634bd3a4e0e1132944aa6eb7a3593492e057396ef1c5ab06ad05",
+      "bytes": 1486466,
+      "width": 1247,
+      "height": 1261,
       "approved": false
     },
     {
@@ -6325,6 +6667,30 @@
       "approved": false
     },
     {
+      "id": "xray_knee_ap",
+      "protocol": "RX/Rodilla",
+      "protocolName": "Rodilla",
+      "sequence": "AP (en carga o supino)",
+      "path": "images/RX/Rodilla/xray_knee_ap.png",
+      "sha256": "60eb3b968db1d254ed910d5d7b74e86d407fb165707b8add5868455415afa85d",
+      "bytes": 2218138,
+      "width": 1024,
+      "height": 1536,
+      "approved": false
+    },
+    {
+      "id": "xray_knee_lateral",
+      "protocol": "RX/Rodilla",
+      "protocolName": "Rodilla",
+      "sequence": "Lateral",
+      "path": "images/RX/Rodilla/xray_knee_lateral.png",
+      "sha256": "b74b6198d6930c4dc6832c31d8ebcd837afccc79b99112b0bed8dae6d3c6e7cb",
+      "bytes": 1904498,
+      "width": 1199,
+      "height": 1312,
+      "approved": false
+    },
+    {
       "id": "xray_knee_rosenberg",
       "protocol": "RX/Rodilla",
       "protocolName": "Rodilla",
@@ -6334,6 +6700,30 @@
       "bytes": 2574372,
       "width": 1536,
       "height": 1024,
+      "approved": false
+    },
+    {
+      "id": "xray_knee_sunrise",
+      "protocol": "RX/Rodilla",
+      "protocolName": "Rodilla",
+      "sequence": "Rótula axial (Defilé)",
+      "path": "images/RX/Rodilla/xray_knee_sunrise.png",
+      "sha256": "8f2abd9e667780033bcfdbd75f2283c45f626915bad3a129434863870487d012",
+      "bytes": 1985230,
+      "width": 1536,
+      "height": 1024,
+      "approved": false
+    },
+    {
+      "id": "xray_knee_tunnel",
+      "protocol": "RX/Rodilla",
+      "protocolName": "Rodilla",
+      "sequence": "Túnel (escotadura intercondílea)",
+      "path": "images/RX/Rodilla/xray_knee_tunnel.png",
+      "sha256": "a81d3acec6bde905ca41ca3c42ee8f3626d53482ee60ed82c378f1eb01fb2329",
+      "bytes": 2330839,
+      "width": 1312,
+      "height": 1199,
       "approved": false
     },
     {
@@ -6349,6 +6739,42 @@
       "approved": false
     },
     {
+      "id": "xray_ankle_ap",
+      "protocol": "RX/Tobillo",
+      "protocolName": "Tobillo",
+      "sequence": "AP",
+      "path": "images/RX/Tobillo/xray_ankle_ap.png",
+      "sha256": "a8778ae36aa2417f37431ebad0faf5f6a60360d853cdc5275238fae0cfc741c0",
+      "bytes": 1805387,
+      "width": 1199,
+      "height": 1312,
+      "approved": false
+    },
+    {
+      "id": "xray_ankle_lateral",
+      "protocol": "RX/Tobillo",
+      "protocolName": "Tobillo",
+      "sequence": "Lateral (mediolateral)",
+      "path": "images/RX/Tobillo/xray_ankle_lateral.png",
+      "sha256": "e5d5fa7192b074c17a93fa94a2e2d00e6d8d8aa0e52c10c7d581cce56e289b74",
+      "bytes": 2168048,
+      "width": 1312,
+      "height": 1199,
+      "approved": false
+    },
+    {
+      "id": "xray_ankle_mortise",
+      "protocol": "RX/Tobillo",
+      "protocolName": "Tobillo",
+      "sequence": "Mortaja",
+      "path": "images/RX/Tobillo/xray_ankle_mortise.png",
+      "sha256": "a900ac53559bf47cda125695650b2472fc46aa4a8d738c81f2206560d75868ac",
+      "bytes": 2088907,
+      "width": 1199,
+      "height": 1312,
+      "approved": false
+    },
+    {
       "id": "xray_chest_ap",
       "protocol": "RX/Torax",
       "protocolName": "Tórax",
@@ -6358,6 +6784,30 @@
       "bytes": 2223280,
       "width": 1374,
       "height": 1145,
+      "approved": false
+    },
+    {
+      "id": "xray_chest_lateral",
+      "protocol": "RX/Torax",
+      "protocolName": "Tórax",
+      "sequence": "Lateral",
+      "path": "images/RX/Torax/xray_chest_lateral.png",
+      "sha256": "2899329affcc4724d74dffc2eff79e40ddac192a21def948e58a45cceae4b1d5",
+      "bytes": 2164078,
+      "width": 1199,
+      "height": 1312,
+      "approved": false
+    },
+    {
+      "id": "xray_chest_pa",
+      "protocol": "RX/Torax",
+      "protocolName": "Tórax",
+      "sequence": "PA en bipedestación",
+      "path": "images/RX/Torax/xray_chest_pa.png",
+      "sha256": "a9e0470a2933b8e0bc9892b35e250d57063d80051142e001b84df93877a731d8",
+      "bytes": 2259336,
+      "width": 1312,
+      "height": 1199,
       "approved": false
     },
     {
